@@ -1,0 +1,14 @@
+C:\Users\Mikae\repos\school\bin\Debug\net9.0\school.exe
+C:\Users\Mikae\repos\school\bin\Debug\net9.0\school.deps.json
+C:\Users\Mikae\repos\school\bin\Debug\net9.0\school.runtimeconfig.json
+C:\Users\Mikae\repos\school\bin\Debug\net9.0\school.dll
+C:\Users\Mikae\repos\school\bin\Debug\net9.0\school.pdb
+C:\Users\Mikae\repos\school\obj\Debug\net9.0\school.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mikae\repos\school\obj\Debug\net9.0\school.AssemblyInfoInputs.cache
+C:\Users\Mikae\repos\school\obj\Debug\net9.0\school.AssemblyInfo.cs
+C:\Users\Mikae\repos\school\obj\Debug\net9.0\school.csproj.CoreCompileInputs.cache
+C:\Users\Mikae\repos\school\obj\Debug\net9.0\school.dll
+C:\Users\Mikae\repos\school\obj\Debug\net9.0\refint\school.dll
+C:\Users\Mikae\repos\school\obj\Debug\net9.0\school.pdb
+C:\Users\Mikae\repos\school\obj\Debug\net9.0\school.genruntimeconfig.cache
+C:\Users\Mikae\repos\school\obj\Debug\net9.0\ref\school.dll
